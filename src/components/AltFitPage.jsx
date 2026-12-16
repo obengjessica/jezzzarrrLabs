@@ -33,7 +33,7 @@ function formatPrice(amount, currency, rates) {
   return new Intl.NumberFormat(locale, {
     style: 'currency',
     currency,
-    maximumFractionDigits: currency === 'GHS' ? 0 : 2,
+    maximumFractionDigits: 2,
   }).format(amount * rate)
 }
 
@@ -223,15 +223,17 @@ export function AltFitPage() {
       detail: product.description,
       variants: product.variants?.length ? product.variants : undefined,
     }))
-    const notebookFoamyBag = altfitProducts.find((product) => product.slug === 'notebook-foamy-bag')
-    if (notebookFoamyBag && !availableProducts.some((product) => product.slug === notebookFoamyBag.slug)) {
-      availableProducts.push({
-        ...notebookFoamyBag,
-        id: notebookFoamyBag.slug,
-        name: notebookFoamyBag.title,
-        image: notebookFoamyBag.imageUrl,
-        detail: notebookFoamyBag.description,
-      })
+    const locallyBundledBags = altfitProducts.filter((product) => product.category === 'Bags')
+    for (const product of locallyBundledBags) {
+      if (!availableProducts.some((availableProduct) => availableProduct.slug === product.slug)) {
+        availableProducts.push({
+          ...product,
+          id: product.slug,
+          name: product.title,
+          image: product.imageUrl,
+          detail: product.description,
+        })
+      }
     }
     return availableProducts
   }, [storedProducts])

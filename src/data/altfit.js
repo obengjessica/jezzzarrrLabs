@@ -49,6 +49,12 @@ const notebookFoamyBag = [
   '/images/optimized/Notebook-Foamy-Model-Sii.webp',
 ]
 
+const notebookFoamyCrossbag = [
+  '/images/optimized/Notebook-Foamy-Crossbag.webp',
+  '/images/optimized/Notebook-Foamy-Crossbag1.webp',
+  '/images/optimized/Notebook-Foamy-Crossbag2.webp',
+]
+
 export const altfitMedia = {
   logo,
   hero: referenceHero,
@@ -86,6 +92,7 @@ export const altfitMedia = {
   ],
   products: [careTees, gemJeans, prettyDamn],
   notebookFoamyBag,
+  notebookFoamyCrossbag,
   collection: [leopardHoodieFront, leopardHoodieBack, leopardTrousers, collectionBoard],
   extras: {
     softGirlEra: [

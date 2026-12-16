@@ -1,47 +1,53 @@
-import logo from '../assets/extracted/altfit-logo-cropped.png'
-import referenceHero from '../assets/extracted/altfit-reference-hero.png'
-import knitCapModel from '../assets/Altfit-modelknits-burgundy-cap.jpeg.png'
-import knitCapModelPink from '../assets/Altfit-modelknits-pink-cap.jpeg.png'
-import knitCapModelBlue from '../assets/Altfit-modelknits-blue-cap.jpeg.png'
-import knitCapModelGlacier from '../assets/Altfit-modelknits-glacier-cap.jpeg.png'
-import knitCapModelOrange from '../assets/Altfit-modelknits-orange-cap.jpeg.png'
-import knitCapModelStreetClose from '../assets/Altfit-modelknits-1.jpeg'
-import knitCapModelStreetFull from '../assets/Altfit-modelknits-2.jpeg'
-import campaignDannel from '../assets/altfit-model-Dannel.png'
-import campaignZee from '../assets/altfit-model-Zee.png'
-import campaignKen from '../assets/altfit-model-ken.png'
-import campaignRilly from '../assets/altfit-model-rilly.png'
-import campaignDuo from '../assets/altfit-models-Ben-and-Olili.png'
-import campaignRillyKen from '../assets/altfit-models-Rilly-and-ken.png'
-import campaignZeeOne from '../assets/altfit-model-zee1.png'
-import campaignZeeTwo from '../assets/altfit-model-zee2.png'
-import campaignDuoTwo from '../assets/altfit-models-ben-and-olili-2.png'
-import campaignRillyKenTwo from '../assets/altfit-models-rilly-and-ken-1.png'
-import campaignRillyKenThree from '../assets/alftfit-models-rilly-and-ken-2.png'
-import careTeesModel from "../assets/altfit-v1.0-don't-care-oversized-Tee-modeling wear.png"
-import careTees from "../assets/altfit-v1.0-don't-care-oversized-Tee.png"
-import gemJeans from '../assets/altfit-v1.0-gem-jeans.png'
-import prettyDamn from '../assets/altfit-v1.0-pretty-damn-oversize-top-black-and-white.png'
-import leopardHoodieFront from '../assets/altfit-v1.2-leopard-gen-front-hoodies.png'
-import leopardHoodieBack from '../assets/altfit-v1.2-leopard-gen-back-hoodies.png'
-import leopardTrousers from '../assets/altfit-v1.2-leopard-gen-front-trouser.png'
-import collectionBoard from '../assets/altfit-v1.2-leopard-gen-full-stock.png'
-import softGirlEra from '../assets/altfit-soft-girl-era-all.png'
-import softGirlEraGlacier from '../assets/altfit-soft-girl-era-glacier.png'
-import softGirlEraWhite from '../assets/altfit-soft-girl-era-white.png'
-import softGirlEraPink from '../assets/altfit-soft-girl-era-pink.png'
-import thunderCapBlack from '../assets/thunder-cap-black.jpeg'
-import thunderCapBlue from '../assets/thunder-cap-blue.jpeg'
-import thunderCapBrown from '../assets/thunder-cap-brown.jpeg'
-import thunderCapBurgundy from '../assets/thunder-cap-burgundy.jpeg'
-import thunderCapGlacier from '../assets/thunder-cap-glacier.jpeg'
-import thunderCapOrange from '../assets/thunder-cap-orange.jpeg'
-import thunderCapPink from '../assets/thunder-cap-pink.jpeg'
-import thunderCapRed from '../assets/thunder-cap-red.jpeg'
-import thunderCapWhite from '../assets/thunder-cap-white.jpeg'
-import thunderCapYellow from '../assets/thunder-cap-yellow.jpeg'
+import logo from '../assets/brand/altfit-header.svg'
+import referenceHero from '../assets/extracted/altfit-reference-hero.webp'
+import knitCapModel from '../assets/Altfit-modelknits-burgundy-cap.webp'
+import knitCapModelPink from '../assets/Altfit-modelknits-pink-cap.webp'
+import knitCapModelBlue from '../assets/Altfit-modelknits-blue-cap.webp'
+import knitCapModelGlacier from '../assets/Altfit-modelknits-glacier-cap.webp'
+import knitCapModelOrange from '../assets/Altfit-modelknits-orange-cap.webp'
+import knitCapModelStreetClose from '../assets/Altfit-modelknits-1.webp'
+import knitCapModelStreetFull from '../assets/Altfit-modelknits-2.webp'
+import campaignDannel from '../assets/altfit-model-Dannel.webp'
+import campaignZee from '../assets/altfit-model-Zee.webp'
+import campaignKen from '../assets/altfit-model-ken.webp'
+import campaignRilly from '../assets/altfit-model-rilly.webp'
+import campaignDuo from '../assets/altfit-models-Ben-and-Olili.webp'
+import campaignRillyKen from '../assets/altfit-models-Rilly-and-ken.webp'
+import campaignZeeOne from '../assets/altfit-model-zee1.webp'
+import campaignZeeTwo from '../assets/altfit-model-zee2.webp'
+import campaignDuoTwo from '../assets/altfit-models-ben-and-olili-2.webp'
+import campaignRillyKenTwo from '../assets/altfit-models-rilly-and-ken-1.webp'
+import campaignRillyKenThree from '../assets/alftfit-models-rilly-and-ken-2.webp'
+import careTeesModel from "../assets/altfit-v1.0-don't-care-oversized-Tee-modeling wear.webp"
+import careTees from "../assets/altfit-v1.0-don't-care-oversized-Tee.webp"
+import gemJeans from '../assets/altfit-v1.0-gem-jeans.webp'
+import prettyDamn from '../assets/altfit-v1.0-pretty-damn-oversize-top-black-and-white.webp'
+import leopardHoodieFront from '../assets/altfit-v1.2-leopard-gen-front-hoodies.webp'
+import leopardHoodieBack from '../assets/altfit-v1.2-leopard-gen-back-hoodies.webp'
+import leopardTrousers from '../assets/altfit-v1.2-leopard-gen-front-trouser.webp'
+import collectionBoard from '../assets/altfit-v1.2-leopard-gen-full-stock.webp'
+import softGirlEra from '../assets/altfit-soft-girl-era-all.webp'
+import softGirlEraGlacier from '../assets/altfit-soft-girl-era-glacier.webp'
+import softGirlEraWhite from '../assets/altfit-soft-girl-era-white.webp'
+import softGirlEraPink from '../assets/altfit-soft-girl-era-pink.webp'
+import thunderCapBlack from '../assets/thunder-cap-black.webp'
+import thunderCapBlue from '../assets/thunder-cap-blue.webp'
+import thunderCapBrown from '../assets/thunder-cap-brown.webp'
+import thunderCapBurgundy from '../assets/thunder-cap-burgundy.webp'
+import thunderCapGlacier from '../assets/thunder-cap-glacier.webp'
+import thunderCapOrange from '../assets/thunder-cap-orange.webp'
+import thunderCapPink from '../assets/thunder-cap-pink.webp'
+import thunderCapRed from '../assets/thunder-cap-red.webp'
+import thunderCapWhite from '../assets/thunder-cap-white.webp'
+import thunderCapYellow from '../assets/thunder-cap-yellow.webp'
 import packagingVideo from '../assets/altfit-logo-and-sales-bag-for-packaging-vid.mp4'
 import jeansVideo from '../assets/altfit-v1.0-gem-jeans-short-video.mp4'
+
+const notebookFoamyBag = [
+  '/images/optimized/Notebook-Foamy-Bag-Models.webp',
+  '/images/optimized/Notebook-Foamy-Model-AJ.webp',
+  '/images/optimized/Notebook-Foamy-Model-Sii.webp',
+]
 
 export const altfitMedia = {
   logo,
@@ -79,6 +85,7 @@ export const altfitMedia = {
     { image: knitCapModelStreetFull, name: 'Thunder / Street look', collection: 'Knit cap campaign' },
   ],
   products: [careTees, gemJeans, prettyDamn],
+  notebookFoamyBag,
   collection: [leopardHoodieFront, leopardHoodieBack, leopardTrousers, collectionBoard],
   extras: {
     softGirlEra: [

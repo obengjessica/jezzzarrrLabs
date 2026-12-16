@@ -1,0 +1,1462 @@
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+html,
+body {
+  max-width: 100%;
+}
+
+body {
+  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+}
+
+.site,
+.altfit-page,
+.admin-page,
+#root {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.site *,
+.altfit-page *,
+.admin-page * {
+  min-width: 0;
+}
+
+.brand img,
+.af-brand img,
+.af-footer img {
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .site .mobile-menu {
+    display: flex;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform .4s ease, visibility 0s linear .4s;
+  }
+
+  .site .mobile-menu.is-open {
+    visibility: visible;
+    pointer-events: auto;
+    transition-delay: 0s;
+  }
+
+  .site .navbar .icon-btn {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .site .navbar .altfit-nav-button,
+  .altfit-page .af-menu-button,
+  .altfit-page .af-nav-actions button,
+  .altfit-page .af-product-meta > button,
+  .altfit-page .af-lookbook-arrow {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .site .navbar {
+    height: 68px;
+    padding-inline: clamp(16px, 4vw, 24px);
+  }
+}
+
+@media (max-width: 768px) {
+  .site {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .site main,
+  .site .wrap,
+  .site .section,
+  .site .hero-grid,
+  .site .about-grid,
+  .site .digital-grid,
+  .site .contact-grid,
+  .site .service-grid,
+  .site .project-grid,
+  .site .footer-grid,
+  .site .hero-grid > *,
+  .site .about-grid > *,
+  .site .digital-grid > *,
+  .site .contact-grid > *,
+  .site .service-grid > *,
+  .site .project-grid > *,
+  .site .footer-grid > *,
+  .site img,
+  .site video,
+  .admin-page,
+  .altfit-page {
+    min-width: 0;
+  }
+
+  .site img,
+  .site video {
+    max-width: 100%;
+  }
+
+  .site .service-card,
+  .site .project-card,
+  .site .ebook-product,
+  .admin-login,
+  .admin-product-form {
+    min-width: 0;
+  }
+
+  .site .project-modal-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site .hero-grid,
+  .site .about-grid,
+  .site .digital-grid,
+  .site .contact-grid,
+  .site .service-grid,
+  .site .project-grid,
+  .site .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site .wrap {
+    padding-inline: clamp(16px, 5vw, 24px);
+  }
+
+  .site .section,
+  .site .about-grid,
+  .site .digital-grid,
+  .site .contact-grid {
+    padding-block: clamp(56px, 12vw, 80px);
+  }
+
+  .site .hero-grid {
+    gap: clamp(24px, 7vw, 40px);
+    padding-top: 112px;
+    padding-bottom: clamp(48px, 10vw, 72px);
+  }
+
+  .site .altfit-image img {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+
+  .site .service-card,
+  .site .project-card > div {
+    padding: clamp(20px, 5vw, 30px);
+  }
+
+  .site .service-image {
+    margin: -clamp(20px, 5vw, 30px) -clamp(20px, 5vw, 30px) clamp(18px, 4vw, 24px);
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--surface);
+  }
+
+  .site .service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .site .project-modal-media img {
+    min-height: 0;
+    max-height: 40vh;
+  }
+
+  .admin-page {
+    padding: 40px clamp(18px, 5vw, 28px);
+  }
+
+  .admin-head h1 {
+    font-size: clamp(30px, 8vw, 44px);
+    overflow-wrap: anywhere;
+  }
+
+  .admin-tabs {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .site .filters button,
+  .site .project-view,
+  .site .contact-methods a,
+  .site .contact-confirmation a,
+  .site .footer-grid a {
+    min-height: 44px;
+  }
+
+  .admin-tabs button,
+  .admin-account a,
+  .admin-account button,
+  .admin-secondary,
+  .admin-form-actions .btn,
+  .admin-form-actions .admin-secondary,
+  .af-button,
+  .af-text-link,
+  .af-pathways button,
+  .af-success .af-message-link {
+    min-height: 44px;
+  }
+
+  .admin-list article {
+    min-width: 0;
+  }
+
+  .admin-record-info {
+    overflow-wrap: anywhere;
+  }
+
+  .af-filters {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .af-filters button {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .af-collection-row,
+  .af-product-grid,
+  .af-video-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    overflow: visible;
+  }
+
+  .af-collection-card,
+  .af-product-card,
+  .af-video-card {
+    min-width: 0;
+  }
+
+  .af-lookbook {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+  }
+
+  .af-lookbook-copy,
+  .af-lookbook-image {
+    min-width: 0;
+  }
+
+  .af-lookbook-image,
+  .af-lookbook-image.second {
+    min-height: clamp(280px, 80vw, 440px);
+    margin-top: 0;
+  }
+
+  .af-lookbook-image.second {
+    display: none;
+  }
+
+  .altfit-page-hero-copy > img {
+    width: min(170px, 60vw);
+    height: auto;
+  }
+
+  .altfit-campaign-grid,
+  .altfit-services-grid,
+  .altfit-product-grid,
+  .altfit-video-grid {
+    min-width: 0;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .site .hero-grid h1 {
+    font-size: clamp(2.75rem, 12vw, 3.5rem);
+    overflow-wrap: anywhere;
+  }
+
+  .site .discipline-row {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .site .discipline-row > div {
+    flex: 1 1 38%;
+    min-width: 0;
+  }
+
+  .site .ebook-product .btn {
+    min-height: 44px;
+  }
+
+  .site .hero-actions .btn {
+    min-height: 44px;
+  }
+
+  .site .contact-grid input,
+  .site .contact-grid select,
+  .site .contact-grid textarea,
+  .contact-grid input,
+  .contact-grid select,
+  .contact-grid textarea,
+  .admin-login input,
+  .admin-product-form input,
+  .admin-product-form textarea,
+  .af-form input,
+  .af-form textarea {
+    font-size: 16px;
+  }
+
+  .site .project-modal {
+    padding: 12px;
+  }
+
+  .site .project-modal-copy {
+    padding: 22px;
+  }
+
+  .site .project-modal-meta {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .admin-page {
+    padding-inline: 16px;
+  }
+
+  .admin-login,
+  .admin-product-form {
+    padding: 18px;
+  }
+
+  .admin-form-actions,
+  .admin-record-actions {
+    flex-wrap: wrap;
+  }
+
+  .admin-list article > img {
+    width: 60px;
+    height: 76px;
+  }
+
+}
+
+@media (max-width: 430px) {
+  .site .nav-actions {
+    gap: 8px;
+  }
+
+  .site .navbar .altfit-nav-button {
+    padding-inline: 9px;
+  }
+
+  .site .footer-grid {
+    gap: 28px;
+  }
+
+  .altfit-page .af-footer {
+    gap: 16px;
+  }
+}
+
+@media (min-width: 801px) {
+  .altfit-page .af-lookbook-gallery {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr);
+  }
+
+  .altfit-page .af-lookbook-gallery .af-lookbook-image {
+    min-height: 0;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    align-self: start;
+  }
+
+  .altfit-page .af-lookbook-gallery .af-lookbook-image.second {
+    min-height: 0;
+    margin-top: clamp(24px, 7vw, 90px);
+  }
+
+  .altfit-page .af-lookbook-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 800px) {
+  .altfit-page .af-lookbook {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+  }
+
+  .altfit-page .af-lookbook-copy {
+    min-width: 0;
+    padding-right: 0;
+  }
+
+  .altfit-page .af-lookbook-gallery {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    touch-action: pan-y;
+    user-select: none;
+  }
+
+  .altfit-page .af-lookbook-gallery .af-lookbook-image {
+    min-width: 0;
+    min-height: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+    grid-area: 1 / 1;
+    overflow: hidden;
+  }
+
+  .altfit-page .af-lookbook-gallery .af-lookbook-image.second {
+    display: none;
+  }
+
+  .altfit-page .af-lookbook-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.af-lookbook-arrow {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+}
+
+button,
+.btn,
+.af-button,
+.af-home-button,
+.af-nav-actions button,
+.af-lookbook-arrow,
+.af-lookbook-dots button,
+.af-close,
+.af-product-meta > button,
+.af-filters button,
+.af-pathways button,
+.admin-account a,
+.admin-account button,
+.admin-secondary,
+.project-modal-close {
+  min-height: 44px;
+}
+
+.af-lookbook-dots button {
+  position: relative;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.af-lookbook-dots button::before {
+  width: 8px;
+  height: 8px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .4);
+  content: '';
+}
+
+.af-lookbook-dots button.active::before {
+  border-color: var(--af-gold);
+  background: var(--af-gold);
+}
+
+html,
+body,
+#root,
+.site,
+.altfit-page {
+  max-width: 100%;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  text-align: left;
+}
+
+.altfit-page {
+  overflow: visible;
+}
+
+.af-product-gallery {
+  position: relative;
+  min-width: 0;
+}
+
+.af-product-gallery-image {
+  width: 100%;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.af-product-gallery-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.af-product-gallery-controls {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  pointer-events: none;
+}
+
+.af-product-gallery-arrow {
+  display: grid;
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+  min-height: 40px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .62);
+  color: #fff;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.af-product-gallery-dots {
+  position: absolute;
+  right: 50%;
+  bottom: 8px;
+  display: flex;
+  transform: translateX(50%);
+  pointer-events: auto;
+}
+
+.af-product-gallery-dots button {
+  display: grid;
+  width: 28px;
+  min-width: 28px;
+  height: 28px;
+  min-height: 28px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.af-product-gallery-dots button::before {
+  width: 8px;
+  height: 8px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .45);
+  content: '';
+}
+
+.af-product-gallery-dots button.active::before {
+  border-color: var(--af-gold);
+  background: var(--af-gold);
+}
+
+.af-product-modal > .af-product-gallery {
+  min-height: 390px;
+}
+
+.af-product-modal > .af-product-gallery .af-product-gallery-image {
+  height: 100%;
+  min-height: 390px;
+  aspect-ratio: auto;
+}
+
+.af-enquiry-cart-summary {
+  margin-top: 20px;
+  padding: 14px;
+  border-left: 2px solid var(--af-gold);
+  background: var(--af-panel);
+  color: #f6f4ef;
+  font-size: 12px;
+}
+
+.af-enquiry-cart-summary ul {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: #aaa;
+}
+
+@media (max-width: 800px) {
+  .af-product-modal > .af-product-gallery {
+    height: 48vh;
+    min-height: 240px;
+  }
+
+  .af-product-modal > .af-product-gallery .af-product-gallery-image {
+    height: 100%;
+    min-height: 240px;
+  }
+}
+
+.site [id],
+.altfit-page [id] {
+  scroll-margin-top: calc(68px + env(safe-area-inset-top));
+}
+
+.site .navbar {
+  position: sticky;
+  inset: auto;
+  top: 0;
+  z-index: 1200;
+  width: 100%;
+  height: calc(76px + env(safe-area-inset-top));
+  padding: env(safe-area-inset-top) clamp(20px, 4vw, 48px) 0;
+  background: rgba(10, 10, 10, .95);
+  border-bottom: 1px solid rgba(217, 169, 45, .28);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  transition: background-color .25s ease, border-color .25s ease;
+}
+
+.site .hero-grid {
+  padding-top: 88px;
+}
+
+.site .brand img {
+  width: min(92px, 27vw);
+  height: auto;
+  max-height: 42px;
+}
+
+.site .mobile-menu {
+  z-index: 1300;
+  padding-top: calc(24px + env(safe-area-inset-top));
+}
+
+.altfit-page .af-nav {
+  position: sticky;
+  inset: auto;
+  top: 0;
+  z-index: 1200;
+  width: 100%;
+  height: calc(64px + env(safe-area-inset-top));
+  padding: env(safe-area-inset-top) clamp(16px, 5vw, 64px) 0;
+  background: rgba(10, 10, 10, .95);
+  border-bottom: 1px solid rgba(217, 169, 45, .32);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.altfit-page .af-nav-actions > button,
+.altfit-page .af-home-button {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  min-height: 44px;
+  justify-content: center;
+  padding: 0;
+}
+
+.altfit-page .af-home-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  white-space: nowrap;
+}
+
+.altfit-page .af-menu {
+  z-index: 1300;
+  padding-top: calc(70px + env(safe-area-inset-top));
+}
+
+.altfit-page .af-search,
+.altfit-page .af-drawer,
+.altfit-page .af-modal {
+  z-index: 1400;
+}
+
+.altfit-page .af-hero {
+  margin-top: 0;
+}
+
+.altfit-page .af-hero-image img,
+.altfit-page .af-hero-modal > img {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.altfit-page .af-lookbook {
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.2fr) minmax(0, .75fr);
+  overflow: visible;
+}
+
+.altfit-page .af-cap-model-feature {
+  grid-column: 3;
+  grid-row: 1;
+  align-self: center;
+}
+
+.altfit-page .af-lookbook-gallery {
+  position: relative;
+  min-width: 0;
+}
+
+.altfit-page .af-lookbook-dots {
+  position: static;
+  inset: auto;
+  transform: none;
+  display: flex;
+  grid-column: 2;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 4px 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  grid-row: 2;
+}
+
+.altfit-page .af-lookbook-dots::-webkit-scrollbar {
+  display: none;
+}
+
+.altfit-page .af-lookbook-dots button {
+  display: grid;
+  flex: 0 0 36px;
+  place-items: center;
+  width: 36px;
+  min-width: 36px;
+  height: 36px;
+  min-height: 36px;
+  padding: 0;
+}
+
+.altfit-page .af-lookbook-dots button::before {
+  display: block;
+  width: 9px;
+  height: 9px;
+}
+
+.altfit-page .af-lookbook-caption {
+  position: static;
+  display: block;
+  grid-column: 2;
+  grid-row: 3;
+  padding: 8px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.altfit-page .af-cap-model-feature {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+}
+
+.altfit-page .af-cap-model-feature img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+
+.altfit-page .af-pathways {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.altfit-page .af-pathways article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.altfit-page .af-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 16px;
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+
+.altfit-page .af-footer > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.altfit-page .af-footer > button {
+  min-height: 44px;
+}
+
+.site > footer {
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+
+.music-dock {
+  z-index: 1100;
+}
+
+.altfit-bubble {
+  z-index: 1090;
+}
+
+@media (max-width: 900px) {
+  .site .navbar nav {
+    display: none;
+  }
+
+  .site .hero-grid {
+    padding-top: 62px;
+  }
+}
+
+@media (max-width: 600px) {
+  .site .mobile-menu {
+    display: none;
+    transform: none;
+  }
+
+  .site .mobile-menu.is-open {
+    display: flex;
+  }
+}
+
+.site .navbar nav {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-width: 0;
+}
+
+.site .nav-actions,
+.site .nav-actions > *,
+.altfit-page .af-nav-actions,
+.altfit-page .af-nav-actions > * {
+  flex-shrink: 0;
+}
+
+.site .nav-actions {
+  gap: 12px;
+}
+
+.altfit-page .af-nav nav {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-width: 0;
+}
+
+.altfit-page .af-nav-actions {
+  gap: 12px;
+}
+
+.altfit-page .af-home-button {
+  width: auto;
+  min-width: 0;
+  height: 44px;
+  min-height: 44px;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.altfit-page .af-nav-actions > button {
+  position: relative;
+}
+
+.altfit-page .af-nav-actions > button b {
+  top: -4px;
+  right: -4px;
+}
+
+.altfit-page .af-lookbook-gallery {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 4 / 5;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.altfit-page .af-lookbook-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.altfit-page .af-lookbook-gallery .af-lookbook-image {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.altfit-page .af-lookbook-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .site .navbar {
+    height: calc(60px + env(safe-area-inset-top));
+    padding: env(safe-area-inset-top) 16px 0;
+  }
+
+  .site .hero-grid {
+    padding-top: 52px;
+  }
+
+  .site .mobile-menu {
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+
+  .altfit-page .af-nav {
+    height: calc(60px + env(safe-area-inset-top));
+    padding: env(safe-area-inset-top) 16px 0;
+    gap: 10px;
+  }
+
+  .altfit-page .af-nav nav {
+    display: none;
+  }
+
+  .altfit-page .af-brand img {
+    width: min(92px, 25vw);
+    height: auto;
+    max-height: 40px;
+  }
+
+  .altfit-page .af-nav-actions {
+    flex: 0 0 auto;
+    gap: 12px;
+  }
+
+  .altfit-page .af-nav-actions > button,
+  .altfit-page .af-home-button {
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+  }
+
+  .altfit-page .af-home-button span {
+    display: none;
+  }
+
+  .altfit-page .af-lookbook {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-inline: clamp(16px, 5vw, 24px);
+  }
+
+  .altfit-page .af-lookbook-copy {
+    grid-column: 1;
+    padding: 0;
+  }
+
+  .altfit-page .af-lookbook-gallery {
+    grid-column: 1;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 4 / 5;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    user-select: none;
+  }
+
+  .altfit-page .af-lookbook-gallery .af-lookbook-image {
+    grid-area: auto;
+    position: relative;
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  .altfit-page .af-lookbook-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .altfit-page .af-lookbook-arrow {
+    top: auto;
+    bottom: 12px;
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    min-height: 40px;
+    background: rgba(8, 8, 8, .78);
+  }
+
+  .altfit-page .af-lookbook-arrow.previous {
+    left: 12px;
+  }
+
+  .altfit-page .af-lookbook-arrow.next {
+    right: 12px;
+  }
+
+  .altfit-page .af-lookbook-dots,
+  .altfit-page .af-lookbook-caption {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .altfit-page .af-lookbook-dots {
+    justify-content: flex-start;
+    padding-inline: 12px;
+    box-sizing: border-box;
+    scroll-padding-inline: 12px;
+  }
+
+  .altfit-page .af-cap-model-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 24px;
+  }
+
+  .altfit-page .af-cap-model-feature img {
+    width: 100%;
+  }
+
+  .altfit-page .af-pathways {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .music-dock {
+    right: calc(12px + env(safe-area-inset-right));
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    width: 56px;
+    min-width: 56px;
+    height: 56px;
+    padding: 6px;
+    border-radius: 50%;
+  }
+
+  .music-dock-art,
+  .music-dock-track,
+  .music-dock-secondary,
+  .music-dock-note {
+    display: none;
+  }
+
+  .music-dock-button {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+    margin: 0;
+  }
+
+  .altfit-bubble {
+    right: calc(12px + env(safe-area-inset-right));
+    bottom: calc(80px + env(safe-area-inset-bottom));
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+    min-height: 64px;
+  }
+
+  .altfit-bubble > span,
+  .altfit-bubble > strong {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .altfit-page .af-nav {
+    padding-inline: 12px;
+    gap: 6px;
+  }
+
+  .altfit-page .af-nav-actions {
+    gap: 12px;
+  }
+
+  .altfit-page .af-home-button span {
+    display: none;
+  }
+
+  .altfit-page .af-lookbook h2 {
+    font-size: clamp(2.2rem, 11vw, 3.2rem);
+  }
+
+  .altfit-page .af-lookbook-dots button {
+    flex-basis: 32px;
+    width: 32px;
+    min-width: 32px;
+  }
+
+  .altfit-page .af-pathways {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .altfit-page .af-pathways article {
+    min-height: 0;
+  }
+}
+
+.site .navbar {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  top: 0;
+  gap: clamp(8px, 1.5vw, 16px);
+  z-index: 1200;
+}
+
+.site .brand,
+.site .nav-actions,
+.site .nav-actions > * {
+  flex-shrink: 0;
+}
+
+.site .brand img {
+  display: block;
+  width: auto;
+  height: 36px;
+  max-width: 34vw;
+  max-height: 36px;
+  object-fit: contain;
+}
+
+.site .nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.site .mobile-menu {
+  z-index: 1300;
+}
+
+.altfit-page {
+  overflow: visible !important;
+}
+
+.altfit-page .af-nav {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  top: 0;
+  z-index: 1200;
+}
+
+.altfit-page .af-brand img {
+  display: block;
+  width: 108px;
+  height: 36px;
+  max-width: 28vw;
+  object-fit: contain;
+  filter: none;
+}
+
+.altfit-page .af-home-button {
+  flex-shrink: 0;
+}
+
+.altfit-page .af-nav-actions > button {
+  flex: 0 0 44px;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+}
+
+.altfit-page .af-nav-actions > button {
+  position: relative;
+}
+
+.altfit-page .af-nav-actions > button b {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  display: grid;
+  width: 16px;
+  height: 16px;
+  place-items: center;
+  border: 1px solid var(--af-bg);
+  border-radius: 50%;
+  background: var(--af-gold);
+  color: #080808;
+  font-size: 9px;
+  line-height: 1;
+}
+
+.altfit-page .af-menu {
+  z-index: 1300;
+}
+
+.altfit-page .af-lookbook-gallery .af-lookbook-image {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+  aspect-ratio: 4 / 5;
+  scroll-snap-align: start;
+}
+
+.altfit-page .af-lookbook-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.altfit-page .af-product-meta {
+  align-items: center;
+}
+
+.altfit-page .af-product-meta > div {
+  min-width: 0;
+  flex: 1 1 auto;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.altfit-page .af-product-meta > button {
+  flex: 0 0 44px;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  min-height: 44px;
+}
+
+.altfit-page .af-product-image > span {
+  right: 8px;
+  bottom: 8px;
+}
+
+.altfit-page .af-footer img {
+  width: 108px;
+  height: 36px;
+  object-fit: contain;
+  filter: none;
+}
+
+.altfit-page .af-footer,
+.site > footer {
+  padding-bottom: calc(112px + env(safe-area-inset-bottom));
+}
+
+.altfit-page .af-hero-image img,
+.altfit-page .af-product-image img,
+.altfit-page .af-lookbook-gallery img,
+.altfit-page .af-collection-card img,
+.altfit-page .af-model-grid img,
+.altfit-page .af-lab img,
+.altfit-page .af-support img,
+.site img,
+.site video {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.altfit-page video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.altfit-bubble.is-scrolled {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(.85);
+}
+
+@media (max-width: 768px) {
+  .site .navbar {
+    height: calc(60px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 16px 0;
+    background: rgba(10, 10, 10, .95);
+    border-bottom: 1px solid rgba(217, 169, 45, .28);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+
+  .site .brand img {
+    height: 32px;
+    max-height: 32px;
+  }
+
+  .site .navbar nav {
+    display: none;
+  }
+
+  .site .nav-actions {
+    margin-left: auto;
+    gap: 8px;
+  }
+
+  .site .nav-actions > .magnetic {
+    display: none;
+  }
+
+  .site .navbar .altfit-nav-button,
+  .site .navbar .icon-btn {
+    display: inline-flex;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .site .navbar .altfit-nav-button span {
+    display: none;
+  }
+
+  .altfit-page .af-nav {
+    height: calc(60px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 12px 0;
+    gap: 8px;
+    background: rgba(10, 10, 10, .95);
+    border-bottom: 1px solid rgba(217, 169, 45, .32);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+
+  .altfit-page .af-nav nav {
+    display: none;
+  }
+
+  .altfit-page .af-nav-actions {
+    flex: 0 0 auto;
+    gap: 8px;
+  }
+
+  .altfit-page .af-nav-actions > a,
+  .altfit-page .af-nav-actions > button {
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+  }
+
+  .altfit-page .af-home-button span {
+    display: none;
+  }
+
+  .altfit-page .af-lookbook-gallery {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    scroll-snap-type: x mandatory;
+  }
+
+  .altfit-page .af-lookbook-gallery .af-lookbook-image {
+    flex-basis: 100%;
+    min-width: 100%;
+    min-height: 0;
+    height: 100%;
+  }
+
+  .altfit-page .af-lookbook-dots {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .altfit-page .af-product-meta {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .altfit-page .af-product-meta > div {
+    text-align: left;
+  }
+
+  .altfit-page .af-product-meta > button {
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+  }
+
+  .altfit-page .af-footer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .altfit-page .af-footer img {
+    width: 108px;
+    height: 36px;
+  }
+
+  .altfit-page .af-product-image > span {
+    right: 8px;
+    bottom: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site .navbar {
+    padding-inline: 12px;
+  }
+
+  .site .nav-actions {
+    gap: 6px;
+  }
+
+  .site .brand img {
+    max-width: 32vw;
+  }
+
+  .altfit-page .af-nav {
+    gap: 6px;
+  }
+
+  .altfit-page .af-nav-actions {
+    gap: 6px;
+  }
+}

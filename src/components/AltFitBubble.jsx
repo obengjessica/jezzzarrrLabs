@@ -18,6 +18,7 @@ const greetings = {
 
 export function AltFitBubble({ page = 'home' }) {
   const [greetingIndex, setGreetingIndex] = useState(0)
+  const [isScrolled, setIsScrolled] = useState(false)
   const isAltFit = page === 'altfit'
   const messages = greetings[page] || greetings.home
   const label = isAltFit ? 'ALTFIT' : 'JEZZZARRR ACTIVE'
@@ -29,8 +30,17 @@ export function AltFitBubble({ page = 'home' }) {
     return () => window.clearInterval(interval)
   }, [messages.length])
 
+  useEffect(() => {
+    function updateScrollState() {
+      setIsScrolled(window.scrollY > 160)
+    }
+    updateScrollState()
+    window.addEventListener('scroll', updateScrollState, { passive: true })
+    return () => window.removeEventListener('scroll', updateScrollState)
+  }, [])
+
   return <a
-    className={`altfit-bubble${isAltFit ? ' altfit-bubble-altfit' : ' altfit-bubble-home'}`}
+    className={`altfit-bubble${isAltFit ? ' altfit-bubble-altfit' : ' altfit-bubble-home'}${isScrolled ? ' is-scrolled' : ''}`}
     href={isAltFit ? '/' : '/altfit'}
     aria-label={isAltFit ? 'Go back to Jezzzarrr Labs' : 'Explore AltFit fashion'}
   >

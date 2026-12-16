@@ -2,6 +2,7 @@ import { FileText } from 'lucide-react'
 import { Btn, Eyebrow, Reveal } from '../ui/index.js'
 import { digitalBooks } from '../data/catalog.js'
 import { useCatalogProducts } from '../hooks/useCatalogProducts.js'
+import { ResponsiveImage } from './ResponsiveImage.jsx'
 
 export function Digital() {
   const { products: books, error } = useCatalogProducts('ebook', digitalBooks)
@@ -11,7 +12,7 @@ export function Digital() {
       <Reveal>
         <div className="ebook-shelf">
           {books.map((book) => <article className="ebook-product" key={book.title}>
-            <img className="ebook-cover" src={book.imageUrl} alt={`${book.title} ebook cover`} />
+            <ResponsiveImage className="ebook-cover" src={book.imageUrl} alt={`${book.title} ebook cover`} width="800" height="1000" loading="lazy" decoding="async" sizes="(max-width: 768px) 45vw, 25vw" />
             <div className="ebook-product-info">
               <h3>{book.title}</h3>
               <p>{book.description}</p>

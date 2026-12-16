@@ -39,6 +39,7 @@ export const altfitProducts = [
   { slug: 'leopard-trouser', title: 'Leopard Gen Trouser Pant', category: 'Pants', imageUrl: altfitMedia.collection[2], description: 'Utility-minded tailoring with a distinct AltFit edge.', price: 300, currency: 'GHS', variants: [] },
   { slug: 'soft-girl-era', title: 'Soft Girl Era', category: 'T-shirts', imageUrl: altfitMedia.extras.softGirlEra[0].image, description: 'The Soft Girl Era graphic in a relaxed everyday fit.', price: 120, currency: 'GHS', variants: altfitMedia.extras.softGirlEra },
   { slug: 'thunder-cap', title: 'Thunder Cap', category: 'Accessories', imageUrl: altfitMedia.extras.thunderCap[0].image, description: 'The Thunder Cap is available in multiple colors.', price: 180, currency: 'GHS', variants: altfitMedia.extras.thunderCap },
+  { slug: 'notebook-foamy-bag', title: 'Notebook Foamy Bag', category: 'Bags', imageUrl: altfitMedia.notebookFoamyBag[0], images: altfitMedia.notebookFoamyBag, description: '', price: 550, currency: 'GHS', variants: [] },
 ]
 
 export const starterCatalog = [

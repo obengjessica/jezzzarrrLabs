@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="72" viewBox="0 0 220 72" fill="none">
+  <title>AltFit</title>
+  <path d="M15 36 31 8l16 28-16 28L15 36Z" stroke="#D9A92D" stroke-width="3"/>
+  <path d="m25 39 6-11 7 11h-5v10h-5V39h-3Z" fill="#F4F1E9"/>
+  <text x="57" y="39" fill="#F4F1E9" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="1">AltFit</text>
+  <text x="59" y="57" fill="#D9A92D" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="2">CODE YOUR DRIP.</text>
+</svg>

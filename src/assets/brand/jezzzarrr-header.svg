@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="92" viewBox="0 0 360 92" fill="none">
+  <title>Jezzzarrr Labs</title>
+  <path d="M4 20h15v35c0 11-7 18-18 18" stroke="#D9A92D" stroke-width="5" stroke-linecap="square"/>
+  <path d="M9 29h5" stroke="#F4F1E9" stroke-width="2"/>
+  <text x="34" y="46" fill="#F4F1E9" font-family="Georgia,serif" font-size="31" letter-spacing="3">JEZZZARRR</text>
+  <text x="35" y="68" fill="#D9A92D" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="6">LABS</text>
+  <path d="M35 78h320" stroke="#D9A92D" stroke-opacity=".55"/>
+  <text x="35" y="89" fill="#9B9689" font-family="Arial,sans-serif" font-size="7" letter-spacing="2">CREATIVE. INNOVATIVE. IMPACTFUL.</text>
+</svg>

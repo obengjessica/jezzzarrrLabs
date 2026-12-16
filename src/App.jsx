@@ -3,31 +3,52 @@ import './hero-layout.css'
 import './digital-contact.css'
 import './admin-dashboard.css'
 import './site-motion.css'
-import { useState } from 'react'
-import { About } from './components/About.jsx'
-import { Admin } from './components/Admin.jsx'
+import './responsive.css'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { AltFitBubble } from './components/AltFitBubble.jsx'
-import { AltFit } from './components/AltFit.jsx'
-import { AltFitPage } from './components/AltFitPage.jsx'
-import { AutoMusic } from './components/AutoMusic.jsx'
-import { Contact } from './components/Contact.jsx'
-import { Digital } from './components/Digital.jsx'
-import { Footer } from './components/Footer.jsx'
-import { Hero } from './components/Hero.jsx'
-import { Marquee } from './components/Marquee.jsx'
-import { MobileMenu } from './components/MobileMenu.jsx'
-import { Navbar } from './components/Navbar.jsx'
-import { Projects } from './components/Projects.jsx'
-import { ProjectDetail } from './components/ProjectDetail.jsx'
 import { SiteOpening } from './components/SiteOpening.jsx'
-import { Services } from './components/Services.jsx'
+const HomePage = lazy(() => import('./components/HomePage.jsx').then((module) => ({ default: module.HomePage })))
+const AltFitPage = lazy(() => import('./components/AltFitPage.jsx').then((module) => ({ default: module.AltFitPage })))
+const Admin = lazy(() => import('./components/Admin.jsx').then((module) => ({ default: module.Admin })))
+const DeferredAutoMusic = lazy(() => import('./components/DeferredAutoMusic.jsx').then((module) => ({ default: module.DeferredAutoMusic })))
+
+const isAltFitRoute = window.location.pathname === '/altfit'
 
 function App() {
-  const [menuOpen, setMenuOpen] = useState(false)
-  const [selectedProject, setSelectedProject] = useState(null)
-  if (window.location.pathname === '/admin') return <Admin />
-  if (window.location.pathname === '/altfit') return <><AltFitPage /><AltFitBubble page="altfit" /><AutoMusic /><SiteOpening /></>
-  return <><div className="site"><Navbar onMenu={() => setMenuOpen(true)} /><MobileMenu open={menuOpen} onClose={() => setMenuOpen(false)} /><main><Hero /><Marquee /><About /><Services /><Projects onSelect={setSelectedProject} /><AltFit /><Digital /><Contact /></main><Footer /><ProjectDetail project={selectedProject} onClose={() => setSelectedProject(null)} /></div><AltFitBubble /><AutoMusic /><SiteOpening /></>
+  const [musicReady, setMusicReady] = useState(false)
+  const [playMusicOnMount, setPlayMusicOnMount] = useState(false)
+  const musicReadyRef = useRef(false)
+  const isAdmin = window.location.pathname === '/admin'
+  const isAltFit = isAltFitRoute
+
+  useEffect(() => {
+    if (isAdmin) return undefined
+    const idle = window.requestIdleCallback || ((callback) => window.setTimeout(callback, 1800))
+    const cancelIdle = window.cancelIdleCallback || window.clearTimeout
+    const idleId = idle(() => {
+      musicReadyRef.current = true
+      setMusicReady(true)
+    }, { timeout: 2500 })
+    function handleOpeningTrack() {
+      if (musicReadyRef.current) return
+      musicReadyRef.current = true
+      setPlayMusicOnMount(true)
+      setMusicReady(true)
+    }
+    window.addEventListener('jezzzarrr:play-opening-track', handleOpeningTrack)
+    return () => {
+      cancelIdle(idleId)
+      window.removeEventListener('jezzzarrr:play-opening-track', handleOpeningTrack)
+    }
+  }, [isAdmin])
+
+  return <>
+    <Suspense fallback={null}>
+      {isAdmin ? <Admin /> : isAltFit ? <><AltFitPage /><AltFitBubble page="altfit" /></> : <><HomePage /><AltFitBubble /></>}
+    </Suspense>
+    {musicReady && <Suspense fallback={null}><DeferredAutoMusic playOnMount={playMusicOnMount} /></Suspense>}
+    {!isAdmin && <SiteOpening />}
+  </>
 }
 
 export default App

@@ -1,7 +1,7 @@
-import goldCoastBuilders from '../assets/project-work-images/gold-coast-builders.jpg'
-import digitalProjects from '../assets/project-work-images/digital-projects.jpg'
-import digitalSafety from '../assets/project-work-images/digital-safety.jpg'
-import loveMoments from '../assets/project-work-images/love-moments.jpg'
+import goldCoastBuilders from '../assets/project-work-images/gold-coast-builders.webp'
+import digitalProjects from '../assets/project-work-images/digital-projects.webp'
+import digitalSafety from '../assets/project-work-images/digital-safety.webp'
+import loveMoments from '../assets/project-work-images/love-moments.webp'
 
 export const projects = [
   {

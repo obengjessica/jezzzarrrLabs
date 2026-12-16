@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { AudioLines, Music2, Pause, Play, SkipForward, Volume2, VolumeX } from 'lucide-react'
 import { musicTracks } from '../data/music.js'
 
@@ -19,6 +19,7 @@ function shuffledTrackOrder() {
 export function AutoMusic() {
   const audioRef = useRef(null)
   const lastAdvancedPosition = useRef(null)
+  const loadedTrackPosition = useRef(null)
   const [trackOrder] = useState(shuffledTrackOrder)
   const [trackPosition, setTrackPosition] = useState(0)
   const trackPositionRef = useRef(trackPosition)
@@ -31,33 +32,16 @@ export function AutoMusic() {
   }, [trackPosition])
 
   useEffect(() => {
-    const audio = audioRef.current
-    if (!audio) return
-
-    audio.volume = 0.38
-    audio.play()
-      .then(() => {
-        setPlaying(true)
-        setNeedsTap(false)
-      })
-      .catch((error) => {
-        if (error.name === 'NotAllowedError') {
-          setNeedsTap(true)
-          return
-        }
-        console.error('Could not start the music playlist:', error)
-      })
-  }, [])
-
-  useEffect(() => {
     function startIntroTrack() {
       const audio = audioRef.current
       if (!audio) return
+      audio.volume = 0.38
       if (trackPositionRef.current !== 0) {
         setTrackPosition(0)
-        audio.src = musicTracks[trackOrder[0]].src
-        audio.load()
       }
+      audio.src = musicTracks[trackOrder[0]].src
+      audio.load()
+      loadedTrackPosition.current = 0
       audio.play()
         .then(() => {
           setPlaying(true)
@@ -73,9 +57,19 @@ export function AutoMusic() {
     return () => window.removeEventListener('jezzzarrr:play-opening-track', startIntroTrack)
   }, [trackOrder])
 
+  const loadTrack = useCallback((position) => {
+    const audio = audioRef.current
+    if (!audio || loadedTrackPosition.current === position) return
+    audio.src = musicTracks[trackOrder[position]].src
+    audio.load()
+    loadedTrackPosition.current = position
+  }, [trackOrder])
+
   function playAudio() {
     const audio = audioRef.current
     if (!audio) return
+    audio.volume = 0.38
+    loadTrack(trackPosition)
     audio.play()
       .then(() => {
         setPlaying(true)
@@ -117,13 +111,14 @@ export function AutoMusic() {
     lastAdvancedPosition.current = null
     if (!playing) return
 
+    loadTrack(trackPosition)
     audioRef.current?.play()
       .then(() => setNeedsTap(false))
       .catch((error) => {
         if (error.name === 'NotAllowedError') setNeedsTap(true)
         else console.error('Could not play the next music track:', error)
       })
-  }, [trackPosition, playing])
+  }, [loadTrack, trackPosition, playing])
 
   function toggleMute() {
     const audio = audioRef.current
@@ -135,7 +130,7 @@ export function AutoMusic() {
   const track = musicTracks[trackOrder[trackPosition]]
 
   return <div className="music-dock" aria-label="Site music player">
-    <audio ref={audioRef} src={track.src} onEnded={handleTrackEnded} onTimeUpdate={handleTrackProgress} preload="auto" />
+    <audio ref={audioRef} onEnded={handleTrackEnded} onTimeUpdate={handleTrackProgress} preload="none" />
     <span className={`music-dock-art${playing ? ' is-playing' : ''}`} aria-hidden="true"><AudioLines size={18} /></span>
     <div className="music-dock-track">
       <strong>{needsTap ? 'Soundtrack' : track.title}</strong>

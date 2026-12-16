@@ -291,7 +291,7 @@ export function Admin() {
     {message && <p className="admin-success" role="status">{message}</p>}
     <div className="admin-list">
       {records.length ? records.map((record) => <article key={record.id}>
-        {record.image_url && <img src={record.image_url} alt="" />}
+        {record.image_url && <img src={record.image_url} alt="" width="74" height="92" loading="lazy" decoding="async" />}
         <div className="admin-record-info"><b>{record.title}</b><p>{record.description || 'No description yet.'}</p><small>{record.category} · {record.currency} {record.price} · {record.active ? 'Live' : 'Hidden'}</small></div>
         <div className="admin-record-actions">{record.active && <button disabled={busy} onClick={() => beginEdit(record)}>Edit</button>}<button disabled={busy} onClick={() => setProductActive(record, !record.active)}>{record.active ? 'Remove from store' : 'Restore to store'}</button></div>
       </article>) : <p className="muted-copy">No products yet. Add one above or load the starter catalog.</p>}
